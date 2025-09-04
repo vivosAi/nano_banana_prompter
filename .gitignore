@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Node (if added later)
+node_modules/
+npm-debug.log*
+
+# Build output (if you bundle)
+dist/
+build/
+

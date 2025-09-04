@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>nano_banana_prompter</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; width: 270px; padding: 12px; background: #f9f9f9; }
+    h3 { margin: 0 0 10px; color: #333; }
+    .row { margin: 10px 0; }
+    input[type="file"] { width: 100%; }
+    button { width: 100%; padding: 12px; border: 0; border-radius: 8px; background: #5EA071; color: #fff; font-weight: 600; cursor: pointer; }
+    button:hover { background: #4a8c5d; }
+    pre#status { margin-top: 10px; font-size: 12px; color: #333; background: #fff; padding: 8px; border-radius: 6px; white-space: pre-wrap; word-break: break-word; }
+  </style>
+</head>
+<body>
+  <h3>nano_banana_prompter</h3>
+  <div class="row">
+    <input type="file" id="csvInput" accept=".csv" />
+  </div>
+  <button id="startButton" disabled>Start Generating</button>
+  <pre id="status">Status: Idle</pre>
+  <!-- keep script last so DOM is ready -->
+  <script src="popup.js"></script>
+</body>
+</html>
